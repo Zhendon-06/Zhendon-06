@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 68" width="288" height="136" role="img" aria-label="ChartView · 交互图表">
+<title>ChartView · 交互图表</title>
+<style>
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="edge"><rect width="144" height="68" rx="6"/></clipPath>
+<g clip-path="url(#edge)">
+<rect x="0" y="0" width="144" height="68" fill="#bff3e6" />
+<g transform="translate(11 19) scale(1)" >
+<path fill="#302545" d="M0 1h2v26h29v2H0Z" />
+<rect x="5" y="13" width="7" height="12" fill="#302545" />
+<rect x="6" y="14" width="5" height="10" fill="#fffdf0" />
+<rect x="14" y="3" width="7" height="22" fill="#302545" />
+<rect x="15" y="4" width="5" height="20" fill="#28bda9" />
+<rect x="23" y="9" width="7" height="16" fill="#302545" />
+<rect x="24" y="10" width="5" height="14" fill="#fffdf0" />
+</g>
+<text x="51" y="31" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#302545">Chart</text>
+<text x="51" y="50" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="12" fill="#302545">交互图表</text>
+</g></svg>

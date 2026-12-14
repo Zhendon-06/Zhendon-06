@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 68" width="288" height="136" role="img" aria-label="CalendarView · 月份日历">
+<title>CalendarView · 月份日历</title>
+<style>
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="edge"><rect width="144" height="68" rx="6"/></clipPath>
+<g clip-path="url(#edge)">
+<rect x="0" y="0" width="144" height="68" fill="#ffd9d6" />
+<g transform="translate(11 19) scale(1)" >
+<path fill="#302545" d="M3 4h25v2h2v21h-2v2h-25v-2h-2v-21h2Z" />
+<rect x="3" y="6" width="25" height="5" fill="#fc7889" />
+<rect x="3" y="13" width="25" height="14" fill="#fffdf0" />
+<rect x="7" y="1" width="2" height="8" fill="#302545" />
+<rect x="22" y="1" width="2" height="8" fill="#302545" />
+<rect x="6" y="15" width="4" height="4" fill="#302545" />
+<rect x="6" y="21" width="4" height="4" fill="#302545" />
+<rect x="13" y="15" width="4" height="4" fill="#302545" />
+<rect x="13" y="21" width="4" height="4" fill="#fc7889" />
+<rect x="20" y="15" width="4" height="4" fill="#302545" />
+<rect x="20" y="21" width="4" height="4" fill="#302545" />
+</g>
+<text x="51" y="31" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#302545">Calendar</text>
+<text x="51" y="50" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="500" font-size="12" fill="#302545">月份日历</text>
+</g></svg>
